@@ -251,9 +251,9 @@ app.post('/api/dealroom/:id/invite', (req, res) => {
   const dealrooms = getDealrooms();
   const room = dealrooms[id];
 
-  if (!room) {
-    return res.status(404).json({ error: 'Deal Room not found' });
-  }
+  // if (!room) {
+  //   return res.status(404).json({ error: 'Deal Room not found' });
+  // }
 
   const existing = room.parties.find(p => p.companyName.toLowerCase() === companyName.toLowerCase());
   if (!existing) {
